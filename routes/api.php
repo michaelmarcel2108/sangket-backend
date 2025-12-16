@@ -12,9 +12,9 @@ Route::get('/user', function (Request $request) {
 // --- Route Tambahan untuk Desa Sangket ---
 
 // 1. Untuk mengambil SEMUA daftar berita
-// Akses di browser/Next.js: http://localhost:8000/api/articles
+// Akses di browser/Next.js: http://localhost:8000/api/berita
 Route::get('/articles', [ArticleController::class, 'index']);
 
 // 2. Untuk mengambil DETAIL satu berita berdasarkan ID
-// Akses di browser/Next.js: http://localhost:8000/api/articles/1
+// Akses di browser/Next.js: http://localhost:8000/api/berita/1
 Route::get('/articles/{id}', [ArticleController::class, 'show']);
