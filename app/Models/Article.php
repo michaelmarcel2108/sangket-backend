@@ -9,14 +9,14 @@ class Article extends Model
 {
     use HasFactory;
 
-    // Menyesuaikan dengan nama tabel di database SQL Anda
-    protected $table = 'articles';
-
-    // Kolom yang diizinkan untuk diisi
+    // Sesuaikan dengan nama kolom di tabel Anda
     protected $fillable = [
-        'title',
-        'content',
-        'image',
-        'category_id',
+        'title', 
+        'desc', 
+        'content', 
+        'category', 
+        'author', 
+        'date', 
+        'image_url'
     ];
 }
